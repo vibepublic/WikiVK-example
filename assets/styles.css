@@ -1,0 +1,20 @@
+img{max-width:100%;height:auto}table{border-collapse:collapse;max-width:100%}td,th{border:1px solid #d5dce3;padding:6px;vertical-align:top}.wk_table_no_border td,.wk_table_no_border th{border:0}.wk_table_fixed{table-layout:fixed}.wk_table_no_margin{margin:0}.wk_cell_no_padding{padding:0}.wk_photo_no_padding{margin:0;padding:0}
+ *{box-sizing:border-box}
+ body{margin:0;background:#f5f2eb;color:#242721;font:14px/1.55 system-ui,sans-serif}
+ main{max-width:56rem;margin:0 auto;min-height:100vh;padding:clamp(16px,5vw,48px);background:#fffefa;border-top:4px solid #346254}
+ h1{margin:0 0 24px;padding-bottom:14px;border-bottom:1px solid #dedbd2;font:600 clamp(24px,4vw,34px)/1.2 Georgia,serif;overflow-wrap:anywhere}
+ a{color:#226354;text-underline-offset:2px}a:hover{color:#184437}a:focus-visible,summary:focus-visible{outline:2px solid #346254;outline-offset:2px}
+ .wk_text{overflow-x:auto;overflow-wrap:anywhere}.wk_text img{vertical-align:middle}
+ .wk_header{margin:16px 0 8px;font-weight:bold}.wk_table{margin:6px 0}.wk_table.wk_table_no_margin{margin:0}
+ details{margin:10px 0;padding:8px 10px;border:1px solid #dedbd2}summary{cursor:pointer}pre{white-space:pre-wrap}
+ .wk_video.archive-video-link:has(img){position:relative;display:inline-block;max-width:100%}
+ .wk_video.archive-video-link:has(img)::after{content:"▶";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#243b34df;color:white;pointer-events:none}
+ .archive-audio{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #dedbd2}
+ .archive-audio-cover{display:grid;place-items:center;flex:0 0 40px;height:40px;overflow:hidden;background:#edeae3;color:#536159}
+ .archive-audio-cover img{width:100%;height:100%;object-fit:cover}.archive-audio-info{flex:1;min-width:0}
+ .archive-audio-title{font-weight:600}.archive-audio-artist,.archive-audio-duration{color:#555d53;font-size:12px}
+ 
+ .archive-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
+ .archive-nav a{display:inline-flex;align-items:center;min-height:38px;padding:6px 12px;background:#f0f4ef;border:1px solid #bdcdc3;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600}
+ .archive-nav a:hover{background:#e5eee6}.archive-nav-source{margin-inline-start:auto}
+ 
